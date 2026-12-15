@@ -1,8 +1,8 @@
-## INICIAR NODE 
+## Iniciar node
 npm init -y
 
-## INSTALAR LA DEPENDENCIA DE EXPRESS 
+## Instalar la dependencia de Express
 npm i express
 
-## INSTALAR LA DEPENDECIA DE TS 
+## Instalar la dependencia de TypeScript
 npm install --save-dev typescript tsx @types/express @types/node
