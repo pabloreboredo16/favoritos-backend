@@ -27,3 +27,6 @@ npm i -D @types/pg
 
 ## Instalar la dependencia argon2 para encriptar contraseñas
 npm i argon2
+
+## Instalar la dependencia del validador zod
+npm i zod
