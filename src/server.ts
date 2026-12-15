@@ -1,7 +1,7 @@
-import app from './app.js';
+import { app } from './app';
 
-const port = 3000;
+const PORT = 3000;
 
-app.listen(port, () => {
-    console.log(`El servidor se encendió en el puerto ${port}`);
+app.listen(PORT, () => {
+  console.log('El servidor está encendido en el puerto ' + PORT);
 });
