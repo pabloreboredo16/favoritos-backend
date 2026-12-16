@@ -1,7 +1,8 @@
-import { insertUser } from "../repositories/user.repository.js";
+import { insertUser } from "./user.repository.js";
 import argon2 from 'argon2';
-import { RegisterInput } from "../schemas/auth.schema.js";
+import { RegisterInput } from "./auth.schema.js";
 
+// El servicio trabaja con apis, disco, repositorios, etc.
 export async function registerUser(user: RegisterInput) {
     const { email, password } = user;
     // Encriptamos la contraseña antes de guardarla en la base de datos
@@ -13,5 +14,5 @@ export async function registerUser(user: RegisterInput) {
         }
     )
     // Insertamos el usuario en la base de con el email y la contraseña encriptada
-    return await insertUser(email, password_hash)
+    return insertUser(email, password_hash)
 }

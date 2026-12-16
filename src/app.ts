@@ -1,12 +1,14 @@
 import express from 'express';
-
+import { authRouter } from './auth/auth.routes.js';
 export const app = express();
 
-app.use(express.json());
+app.use(express.json({limit: '16kb'}));
 
-// Endpoint http://localhost:3000/
-app.get('/', (_req, res) => {
-  res.status(200).send('Servidor funcionando');
+app.use('/api/auth', authRouter);
+
+// Endpoint http://localhost:3000/prueba
+app.get('/prueba', (_req, res) => {
+  res.status(200).send('Servidor funcionando !!!');
 });
 
 // Endpoint http://localhost:3000/api/health

@@ -1,5 +1,6 @@
-import { pool } from '../../db/postgres.js'
+import { pool } from '../db/postgres.js'
 
+// El repositorio solamente trabaja con la base de datos.
 export async function insertUser(email: string, password_hash: string){
     const query = `
         INSERT INTO users(email, password_hash) 
